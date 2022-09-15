@@ -1,5 +1,3 @@
-# Kirby Accordion Field
-
 Kirby accordion field plugin collapses the content below headlines in Panel for Kirby 3.
 
 ![kirby-accordion-field](https://user-images.githubusercontent.com/3393422/131719194-395ec239-d88a-4866-b754-9a023dce02de.png)
